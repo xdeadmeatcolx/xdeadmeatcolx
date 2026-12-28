@@ -6,8 +6,8 @@
 <tbody>
 <tr>
 <td width="300" align="center" valign="middle">
-<img src="https://64.media.tumblr.com/427369ec02d5dc947f91190421767f44/23acc517acb2a8a0-1c/s400x600/afec9f1cc666303515940fd84cf7b68f52735a05.gifv" width="450">
-<a href="https://pin.it/5QEdPmDK5"><img src="https://64.media.tumblr.com/4c340ce7fe3fb62518db407ee6114872/23acc517acb2a8a0-03/s1280x1920/935baec543be62b638f0286d2d07ec74a6a793a4.pnj" width="450"></a>
+<img src="https://64.media.tumblr.com/427369ec02d5dc947f91190421767f44/23acc517acb2a8a0-1c/s400x600/afec9f1cc666303515940fd84cf7b68f52735a05.gifv" width="500">
+<a href="https://pin.it/5QEdPmDK5"><img src="https://64.media.tumblr.com/4c340ce7fe3fb62518db407ee6114872/23acc517acb2a8a0-03/s1280x1920/935baec543be62b638f0286d2d07ec74a6a793a4.pnj" width="500"></a>
 </td>
 <td valign="middle">
 

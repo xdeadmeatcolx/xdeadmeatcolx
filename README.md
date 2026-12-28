@@ -24,7 +24,7 @@ $\color{#BD1701}{\small\textsf{f; skin or ask \quad -15 dni \quad freely c+h}}$<
 $\color{#BD1701}{\small\textsf{w2i or sign ata \quad status in name}}$<br>
 $\color{#BD1701}{\small\textsf{check links for info}}$<br>
 $\color{#E84816}{\textsf{︶︶︶︶ \quad}}$<br>
-<a href="https://fluffle.cc/deadmeat"><img src="https://64.media.tumblr.com/053134ad580c3b780726bd8bf4343888/23acc517acb2a8a0-f5/s1280x1920/77cdfe47a0458bfd66a9566f722c33363ccd0e36.pnj" width="300"></a>
+<a href="https://fluffle.cc/deadmeat"><img src="https://64.media.tumblr.com/053134ad580c3b780726bd8bf4343888/23acc517acb2a8a0-f5/s1280x1920/77cdfe47a0458bfd66a9566f722c33363ccd0e36.pnj" width="200"></a>
 </details>
 </td>
 </tr>

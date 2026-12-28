@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://64.media.tumblr.com/8955607b83be9521df68d4cd2ac3e01a/23acc517acb2a8a0-6f/s2048x3072/cd73455071c95171010467477e99c1de508a31d0.pnj" width="650">
+<img src="https://64.media.tumblr.com/8955607b83be9521df68d4cd2ac3e01a/23acc517acb2a8a0-6f/s2048x3072/cd73455071c95171010467477e99c1de508a31d0.pnj" width="670">
 
 <table>
 <tbody>
@@ -63,6 +63,6 @@ $\color{#BD1701}{\small\textsf{f/o = fictional other skin}}$<br></br>
 </tbody>
 </table>
 
-<img src="https://64.media.tumblr.com/417fcea36759e50fa5f328c30000908b/23acc517acb2a8a0-d6/s2048x3072/2970a0b9e5efdd9b103f7b104c2f3eb99be3e089.pnj" width="650">
+<img src="https://64.media.tumblr.com/417fcea36759e50fa5f328c30000908b/23acc517acb2a8a0-d6/s2048x3072/2970a0b9e5efdd9b103f7b104c2f3eb99be3e089.pnj" width="670">
 
 </div>

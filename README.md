@@ -1,15 +1,13 @@
-**wip! all imgs r placeholders**
-
 <div align="center">
 
-<img src="https://64.media.tumblr.com/c2ac56be3ee8df8ea40c1bc9ee2a6d36/5c946af0eadf9488-15/s1280x1920/b2767c9d53bbaf17bfb77751ff1b73fe70a49c58.pnj" width="500">
+<img src="https://64.media.tumblr.com/8955607b83be9521df68d4cd2ac3e01a/23acc517acb2a8a0-6f/s2048x3072/cd73455071c95171010467477e99c1de508a31d0.pnj" width="700">
 
 <table>
 <tbody>
 <tr>
 <td width="300" align="center" valign="middle">
-<img src="https://64.media.tumblr.com/ae87d6162f9c45260204766444633ca4/e85fd39a47e9cb1a-ad/s1280x1920/334ee5a752309fd77302b03994a35691b5bfd2c7.pnj" width="200">
-<img src="https://64.media.tumblr.com/299c3e348d46a4a14dd223881d9e0bfb/9b746fa3563f7894-fd/s2048x3072/c40b997dde01255841d678b98345615e4e6974c3.pnj" width="200">
+<img src="https://64.media.tumblr.com/427369ec02d5dc947f91190421767f44/23acc517acb2a8a0-1c/s400x600/afec9f1cc666303515940fd84cf7b68f52735a05.gifv" width="400">
+<a href="https://pin.it/5QEdPmDK5"><img src="https://64.media.tumblr.com/4c340ce7fe3fb62518db407ee6114872/23acc517acb2a8a0-03/s1280x1920/935baec543be62b638f0286d2d07ec74a6a793a4.pnj" width="400"></a>
 </td>
 <td valign="middle">
 
@@ -18,14 +16,15 @@
 <tr>
 <td>
 <details align="center">
-<summary>$\color{#ff0000}{{\quad THE \quad DEAMDEAT \quad COLLECTIVE \quad}}$<img src="https://enchantments.carrd.co/assets/images/gallery01/e4e26362.gif?v=82b4b006"></summary>
-$\color{#b10000}{{ ⠀⠀or \quad deadmeat}}$<br></br>
-$\color{#ff0000}{\textsf{\quad ︵︵︵︵}}$<br>
-$\color{#910000}{\small\textsf{18yo \quad didsys \quad heノtheyノit ask}}$<br>
-$\color{#910000}{\small\textsf{freely c+h \quad -15 dni \quad f; skin or ask}}$<br>
-$\color{#910000}{\small\textsf{w2i or sign ata \quad status in name}}$<br>
-$\color{#ff0000}{\textsf{︶︶︶︶ \quad}}$<br>
-<a href="https://fluffle.cc/deadmeat"><img src="https://64.media.tumblr.com/b9e0cc6cb4e61a73f2bf8f51c1cf7735/d26f6a3b103e0133-fd/s1280x1920/a53e0362d2a6286577685675fe223f58e3df4f84.pnj" width="80"></a>
+<summary>$\color{#E84816}{{\quad THE \quad DEAMDEAT \quad COLLECTIVE \quad}}$<img src="https://64.media.tumblr.com/356946b7fbf806d82cf6e3af43b6e38b/23acc517acb2a8a0-be/s75x75_c1/ee6e7da361ef3e4037852cf9209d9871c9c56f01.gifv"></summary>
+$\color{#D22F0B}{{ ⠀⠀or \quad deadmeat}}$<br></br>
+$\color{#E84816}{\textsf{\quad ︵︵︵︵}}$<br>
+$\color{#BD1701}{\small\textsf{18yo \quad didsys \quad heノtheyノit ask}}$<br>
+$\color{#BD1701}{\small\textsf{f; skin or ask \quad -15 dni \quad freely c+h}}$<br>
+$\color{#BD1701}{\small\textsf{w2i or sign ata \quad status in name}}$<br>
+$\color{#BD1701}{\small\textsf{check links for info}}$<br>
+$\color{#E84816}{\textsf{︶︶︶︶ \quad}}$<br>
+<a href="https://fluffle.cc/deadmeat"><img src="https://64.media.tumblr.com/053134ad580c3b780726bd8bf4343888/23acc517acb2a8a0-f5/s1280x1920/77cdfe47a0458bfd66a9566f722c33363ccd0e36.pnj" width="300"></a>
 </details>
 </td>
 </tr>
@@ -42,28 +41,28 @@ $\color{#ff0000}{\textsf{︶︶︶︶ \quad}}$<br>
 <tr>
 <td>
 <details align="center">
-<summary>$\color{#ff0000}{{\quad ✦ \quad extended \quad}}$</summary>
-<img src="https://64.media.tumblr.com/9054ab402d1ab5a3510101ddbe7cff11/5c946af0eadf9488-7a/s2048x3072/f4dece85fefb233bc732056cfa7eb405e3eda634.pnj" width="400">
+<summary>$\color{#E84816}{{\quad ✦ \quad extended \quad}}$</summary>
+<img src="https://64.media.tumblr.com/be952d4f4b4bb51571cabd24940ad782/23acc517acb2a8a0-57/s2048x3072/92730cff0670e919e0a54ec010c29a7056688871.pnj" width="400">
 
-<div align="left"><br>$\color{#910000}{\small\textsf{in safe server, sometimes 18+ server if interacting less}}$<br>
-$\color{#910000}{\small\textsf{area changes depending on fandom or fronter, above market if alone}}$<br>
-$\color{#910000}{\small\textsf{friend requesting after interacting is encouraged}}$<br>
-$\color{#910000}{\small\textsf{we hide freely and are nonconfrontational}}$<br>
-$\color{#910000}{\small\textsf{usually offtab but we disconnect often, sometimes slow replies}}$<br>
-$\color{#910000}{\small\textsf{avoid interacting if -15, 16+ preferred please}}$<br>
-$\color{#910000}{\small\textsf{dont care if anyone takes inspiration just dont fully copy}}$<br>
-$\color{#910000}{\small\textsf{we are always friendly and free to interact unless said otherwise!}}$<br></div></br>
+<div align="left"><br>$\color{#BD1701}{\small\textsf{in safe server, sometimes 18+ server if interacting less}}$<br>
+$\color{#BD1701}{\small\textsf{area changes depending on fandom or fronter, above market if alone}}$<br>
+$\color{#BD1701}{\small\textsf{friend requesting after interacting is encouraged}}$<br>
+$\color{#BD1701}{\small\textsf{we hide freely and are nonconfrontational}}$<br>
+$\color{#BD1701}{\small\textsf{usually offtab but we disconnect often, sometimes slow replies}}$<br>
+$\color{#BD1701}{\small\textsf{avoid interacting if -15, 16+ preferred please}}$<br>
+$\color{#BD1701}{\small\textsf{dont care if anyone takes inspiration just dont fully copy}}$<br>
+$\color{#BD1701}{\small\textsf{we are always friendly and free to interact unless said otherwise!}}$<br></div></br>
 <div align="right">
-$\color{#910000}{\small\textsf{fict = fictives skin}}$<br>
-$\color{#910000}{\small\textsf{me = irl or specific alters skin}}$<br>
-$\color{#910000}{\small\textsf{cos = cosplay skin}}$<br>
-$\color{#910000}{\small\textsf{f/o = fictional other skin}}$<br></br>
-<img src="https://64.media.tumblr.com/e036e16b7246aa9c06712484de96761a/5c946af0eadf9488-bb/s2048x3072/0cdcc9dbea4f283ee89303fa865557db593ef82f.pnj" width="400">
+$\color{#BD1701}{\small\textsf{fict = fictives skin}}$<br>
+$\color{#BD1701}{\small\textsf{me = irl or specific alters skin}}$<br>
+$\color{#BD1701}{\small\textsf{cos = cosplay skin}}$<br>
+$\color{#BD1701}{\small\textsf{f/o = fictional other skin}}$<br></br>
+<img src="https://64.media.tumblr.com/f55c7b7acb8f38d2604007f3a6306798/23acc517acb2a8a0-2a/s2048x3072/d36f00e3de47fae4f3efd083ae7a5c90a45a95e2.pnj" width="400">
 </td>
 </tr>
 </tbody>
 </table>
 
-<img src="https://64.media.tumblr.com/b91f8efeb5ed3dcf8051d914423a5af1/5c946af0eadf9488-3a/s1280x1920/d54423f73aec05898b3815a9bc38282cb0451ad8.pnj" width="500">
+<img src="https://64.media.tumblr.com/417fcea36759e50fa5f328c30000908b/23acc517acb2a8a0-d6/s2048x3072/2970a0b9e5efdd9b103f7b104c2f3eb99be3e089.pnj" width="700">
 
 </div>
